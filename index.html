@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <!-- Primary Meta Tags -->
+    <title>Throttle Bangali | Best Bike Community in Kolkata & West Bengal</title>
+    <meta name="title" content="Throttle Bangali | Best Bike Community in Kolkata & West Bengal">
+    <meta name="description" content="Join Throttle Bangali, the best Bengali bike riding group. Discover upcoming bike tours, weekend bike trips, and connect with a passionate family of riders in Kolkata and West Bengal.">
+    <meta name="keywords" content="best bike community in kolkata, best bike community in west bengal, best bengali bike riding group, upcoming bike tours, bike trips, motorcycle club kolkata, rider group west bengal, weekend rides kolkata">
+    <meta name="author" content="Throttle Bangali">
+    <meta name="robots" content="index, follow">
+
+    <!-- GEO Tags -->
+    <meta name="geo.region" content="IN-WB" />
+    <meta name="geo.placename" content="Kolkata" />
+    <meta name="geo.position" content="22.5726;88.3639" />
+    <meta name="ICBM" content="22.5726, 88.3639" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://throttlebangali.in/">
+    <meta property="og:title" content="Throttle Bangali | Best Bike Community in Kolkata">
+    <meta property="og:description" content="Life is too short to ride alone. Join the best bike community in West Bengal. One Ride. One Family. Endless Memories.">
+    <meta property="og:image" content="images/logo.jpeg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://throttlebangali.in/">
+    <meta property="twitter:title" content="Throttle Bangali | Best Bike Community in Kolkata">
+    <meta property="twitter:description" content="Life is too short to ride alone. Join the best bike community in West Bengal. One Ride. One Family. Endless Memories.">
+    <meta property="twitter:image" content="images/logo.jpeg">
+
+    <!-- Schema.org for Google (AEO/SEO) -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "SportsClub",
+            "name": "Throttle Bangali",
+            "image": "images/logo.jpeg",
+            "description": "The best Bengali bike riding group in Kolkata, West Bengal. Organizing upcoming bike tours, weekend bike trips, and fostering a deep community brotherhood.",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Kolkata",
+                "addressRegion": "West Bengal",
+                "addressCountry": "IN"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 22.5726,
+                "longitude": 88.3639
+            },
+            "url": "https://throttlebangali.in",
+            "slogan": "One Ride. One Family. Endless Memories."
+        }
+    </script>
+
+    <!-- Fonts: Inter for readability, Oslwald for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tb: {
+                            black: '#0a0a0a',
+                            dark: '#171717',
+                            yellow: '#facc15', // vibrant yellow matching the logo
+                            hover: '#eab308'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Oswald', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles & Overrides */
+        body {
+            background-color: #0a0a0a;
+            color: #f5f5f5;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Hide scrollbar for cleaner app-like look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #facc15;
+        }
+
+        /* Mobile Bottom Nav Active States */
+        .nav-item.active {
+            color: #facc15;
+        }
+        .nav-item.active .nav-indicator {
+            opacity: 1;
+            transform: scale(1);
+        }
+        .nav-indicator {
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: scale(0);
+        }
+
+        /* Gradient Text */
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(90deg, #facc15, #fef08a);
+        }
+
+        /* Glassmorphism for floating elements */
+        .glass {
+            background: rgba(23, 23, 23, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(250, 204, 21, 0.1);
+        }
+
+        /* PB for mobile padding due to fixed nav */
+        @media (max-width: 768px) {
+            body { padding-bottom: 80px; }
+        }
+    </style>
+</head>
+<body class="antialiased font-sans selection:bg-tb-yellow selection:text-tb-black relative">
+
+<!-- Desktop Header -->
+<header class="hidden md:flex fixed top-0 w-full glass z-50 px-8 py-4 justify-between items-center border-b border-tb-yellow/20">
+    <a href="#hero" class="flex items-center gap-3">
+        <img src="images/logo.jpeg" alt="Throttle Bangali Logo" class="w-12 h-12 rounded-full border-2 border-tb-yellow object-cover">
+        <span class="font-heading font-bold text-2xl uppercase tracking-wider text-white">Throttle <span class="text-tb-yellow">Bangali</span></span>
+    </a>
+    <nav class="flex gap-6 font-medium text-sm tracking-wide">
+        <a href="#about" class="hover:text-tb-yellow transition-colors">About Us</a>
+        <a href="#join" class="hover:text-tb-yellow transition-colors">Join Community</a>
+        <a href="#features" class="hover:text-tb-yellow transition-colors">Upcoming App</a>
+        <a href="#register" class="hover:text-tb-yellow transition-colors">Pre-Register</a>
+        <a href="#contact" class="hover:text-tb-yellow transition-colors">Contact</a>
+    </nav>
+</header>
+
+<!-- Mobile Top Bar -->
+<div class="md:hidden flex sticky top-0 w-full glass z-40 px-4 py-3 items-center justify-center border-b border-tb-yellow/20">
+    <div class="flex items-center gap-2">
+        <img src="images/logo.jpeg" alt="Throttle Bangali Logo" class="w-8 h-8 rounded-full border border-tb-yellow object-cover">
+        <span class="font-heading font-bold text-xl uppercase tracking-wider text-white">Throttle <span class="text-tb-yellow">Bangali</span></span>
+    </div>
+</div>
+
+<main>
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-[90vh] md:min-h-screen flex items-center justify-center overflow-hidden pt-16 md:pt-0">
+        <!-- Background effects -->
+        <div class="absolute inset-0 bg-tb-black">
+            <div class="absolute inset-0 opacity-20" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23facc15\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent to-tb-black"></div>
+            <!-- Yellow glow behind logo -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-tb-yellow rounded-full blur-[120px] opacity-20"></div>
+        </div>
+
+        <div class="relative z-10 container mx-auto px-6 text-center">
+            <img src="images/logo.jpeg" alt="Throttle Bangali Community Logo" class="w-40 h-40 md:w-56 md:h-56 mx-auto rounded-full border-4 border-tb-yellow shadow-[0_0_30px_rgba(250,204,21,0.3)] mb-8 object-cover animate-pulse hover:animate-none transition-all">
+
+            <h1 class="font-heading text-4xl md:text-7xl font-bold uppercase mb-4 tracking-tight">
+                <span class="text-white">Throttle</span> <span class="text-tb-yellow">Bangali</span>
+            </h1>
+
+            <p class="text-xl md:text-2xl font-medium mb-6 text-gray-300">
+                Fueled by Brotherhood, Driven by Passion.
+            </p>
+
+            <h2 class="text-lg md:text-xl font-light italic text-gray-400 max-w-2xl mx-auto mb-10">
+                "Life is too short to ride alone. Come ride with people who will remember your name, wait for you on every ride, and celebrate every milestone with you."
+            </h2>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#join" class="bg-tb-yellow text-tb-black font-bold py-3 px-8 rounded-full hover:bg-tb-hover transition-transform hover:scale-105 active:scale-95 flex items-center justify-center gap-2 text-lg">
+                    <i class="ph ph-motorcycle text-2xl"></i> Join the Family
+                </a>
+                <a href="#register" class="bg-transparent border-2 border-tb-yellow text-tb-yellow font-bold py-3 px-8 rounded-full hover:bg-tb-yellow/10 transition-transform hover:scale-105 active:scale-95 flex items-center justify-center gap-2 text-lg">
+                    <i class="ph ph-identification-card text-2xl"></i> Pre-Register
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-tb-dark relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold uppercase mb-4"><span class="text-tb-yellow">Why Join</span> Throttle Bangali?</h2>
+                <div class="w-24 h-1 bg-tb-yellow mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-gray-300 text-lg leading-relaxed">
+                    <p class="font-medium text-white text-xl border-l-4 border-tb-yellow pl-4">
+                        A bike may bring us together, but it's the people who make us stay.
+                    </p>
+                    <p>
+                        At <strong class="text-tb-yellow">Throttle Bangali</strong>, no one rides alone. We celebrate together, laugh together, explore together, and stand by each other when someone needs help. Every ride creates a new memory, and every member becomes a part of our family.
+                    </p>
+                    <p class="italic text-gray-400">
+                        "You may join us as a rider, but you'll stay because you found a family." ❤️🏍️
+                    </p>
+                    <div class="bg-tb-black p-6 rounded-2xl border border-gray-800 shadow-lg mt-6">
+                        <h3 class="text-tb-yellow font-heading text-xl uppercase mb-4">Taglines that Define Us:</h3>
+                        <ul class="space-y-2 text-sm md:text-base font-medium">
+                            <li>✨ One Ride. One Family. Endless Memories.</li>
+                            <li>✨ Ride Together. Grow Together. Stay Together.</li>
+                            <li>✨ Where Every Rider Finds a Family.</li>
+                            <li>✨ Not Just a Riding Group, A Bond That Lasts Forever.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Feature Cards -->
+                    <div class="bg-tb-black p-5 rounded-xl border border-gray-800 hover:border-tb-yellow/50 transition-colors group">
+                        <div class="text-3xl mb-3 group-hover:scale-110 transition-transform">🤝</div>
+                        <h4 class="font-bold text-white mb-2">Be Part of a Family</h4>
+                        <p class="text-sm text-gray-400">More than a riding group; a family that supports each other unconditionally.</p>
+                    </div>
+                    <div class="bg-tb-black p-5 rounded-xl border border-gray-800 hover:border-tb-yellow/50 transition-colors group">
+                        <div class="text-3xl mb-3 group-hover:scale-110 transition-transform">🏍️</div>
+                        <h4 class="font-bold text-white mb-2">Weekend Rides</h4>
+                        <p class="text-sm text-gray-400">Enjoy exciting rides, refreshing tea meets, and memorable road trips.</p>
+                    </div>
+                    <div class="bg-tb-black p-5 rounded-xl border border-gray-800 hover:border-tb-yellow/50 transition-colors group">
+                        <div class="text-3xl mb-3 group-hover:scale-110 transition-transform">🛡️</div>
+                        <h4 class="font-bold text-white mb-2">Ride Safe Together</h4>
+                        <p class="text-sm text-gray-400">Group rides with safety, discipline, and respect as our utmost priority.</p>
+                    </div>
+                    <div class="bg-tb-black p-5 rounded-xl border border-gray-800 hover:border-tb-yellow/50 transition-colors group">
+                        <div class="text-3xl mb-3 group-hover:scale-110 transition-transform">❤️</div>
+                        <h4 class="font-bold text-white mb-2">Support in Every Journey</h4>
+                        <p class="text-sm text-gray-400">Whether a breakdown or a tough time, your riding family is always there.</p>
+                    </div>
+                    <div class="bg-tb-black p-5 rounded-xl border border-gray-800 hover:border-tb-yellow/50 transition-colors group">
+                        <div class="text-3xl mb-3 group-hover:scale-110 transition-transform">🌄</div>
+                        <h4 class="font-bold text-white mb-2">Explore New Destinations</h4>
+                        <p class="text-sm text-gray-400">Discover beautiful roads and hidden places across West Bengal and beyond.</p>
+                    </div>
+                    <div class="bg-tb-black p-5 rounded-xl border border-gray-800 hover:border-tb-yellow/50 transition-colors group">
+                        <div class="text-3xl mb-3 group-hover:scale-110 transition-transform">☕</div>
+                        <h4 class="font-bold text-white mb-2">Tea & Conversations</h4>
+                        <p class="text-sm text-gray-400">Laughter, deep conversations, and unforgettable moments off the saddle.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Communities Section -->
+    <section id="join" class="py-20 bg-tb-black relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold uppercase mb-4">Join The <span class="text-tb-yellow">Brotherhood</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Everyone is welcome. Whether you're a beginner or an experienced rider, you'll always have a place with us. Connect with the best Bengali bike riding group today.</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-8 max-w-4xl mx-auto">
+                <!-- WhatsApp Card -->
+                <div class="flex-1 bg-gradient-to-br from-green-900/40 to-black p-8 rounded-3xl border border-green-500/30 text-center relative overflow-hidden group">
+                    <div class="absolute -right-10 -top-10 text-green-500/10 text-9xl group-hover:scale-110 transition-transform duration-500">
+                        <i class="ph-fill ph-whatsapp-logo"></i>
+                    </div>
+                    <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6 shadow-[0_0_20px_rgba(34,197,94,0.4)]">
+                        <i class="ph-fill ph-whatsapp-logo text-4xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">WhatsApp Group</h3>
+                    <p class="text-gray-300 mb-8 text-sm">Get instant updates for weekend rides, quick meetups, and real-time support on the road.</p>
+                    <a href="https://chat.whatsapp.com/I6NUxmagNwU15Fv5d0Nldl" target="_blank" class="inline-block w-full bg-green-500 text-white font-bold py-3 px-6 rounded-xl hover:bg-green-600 transition-colors shadow-lg shadow-green-500/20 active:scale-95">
+                        Join WhatsApp Community
+                    </a>
+                </div>
+
+                <!-- Facebook Card -->
+                <div class="flex-1 bg-gradient-to-br from-blue-900/40 to-black p-8 rounded-3xl border border-blue-500/30 text-center relative overflow-hidden group">
+                    <div class="absolute -right-10 -top-10 text-blue-500/10 text-9xl group-hover:scale-110 transition-transform duration-500">
+                        <i class="ph-fill ph-facebook-logo"></i>
+                    </div>
+                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-[0_0_20px_rgba(37,99,235,0.4)]">
+                        <i class="ph-fill ph-facebook-logo text-4xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Facebook Community</h3>
+                    <p class="text-gray-300 mb-8 text-sm">Share your ride memories, photos, travel experiences, and engage with the huge community.</p>
+                    <a href="https://www.facebook.com/groups/throttlebangali/" target="_blank" class="inline-block w-full bg-blue-600 text-white font-bold py-3 px-6 rounded-xl hover:bg-blue-700 transition-colors shadow-lg shadow-blue-600/20 active:scale-95">
+                        Join Group
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Features Section -->
+    <section id="features" class="py-20 bg-tb-dark relative border-y border-gray-800">
+        <!-- Decorative pattern -->
+        <div class="absolute inset-0 opacity-[0.03] bg-[radial-gradient(#facc15_1px,transparent_1px)] [background-size:20px_20px]"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-tb-yellow text-sm font-bold tracking-widest uppercase mb-2 block">Coming Soon</span>
+                <h2 class="font-heading text-3xl md:text-5xl font-bold uppercase mb-4">The Next-Gen <span class="text-tb-yellow">Rider Hub</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">We are building an exclusive platform to make our brotherhood even stronger. An app-like experience designed purely for Throttle Bangali members.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Feature 1 -->
+                <div class="bg-tb-black border border-gray-800 p-6 rounded-2xl flex flex-col items-start hover:border-tb-yellow/50 transition-colors">
+                    <div class="p-3 bg-tb-dark rounded-xl text-tb-yellow mb-4 border border-gray-800">
+                        <i class="ph ph-identification-badge text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Member Dashboard</h3>
+                    <p class="text-gray-400 text-sm">Your personalized profile showing ride stats, badges earned, and membership details.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-tb-black border border-gray-800 p-6 rounded-2xl flex flex-col items-start hover:border-tb-yellow/50 transition-colors">
+                    <div class="p-3 bg-tb-dark rounded-xl text-tb-yellow mb-4 border border-gray-800">
+                        <i class="ph ph-map-trifold text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Plan & Join Rides</h3>
+                    <p class="text-gray-400 text-sm">Discover upcoming bike tours, RSVP for weekend trips, and view detailed route maps instantly.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-tb-black border border-gray-800 p-6 rounded-2xl flex flex-col items-start hover:border-tb-yellow/50 transition-colors">
+                    <div class="p-3 bg-tb-dark rounded-xl text-tb-yellow mb-4 border border-gray-800">
+                        <i class="ph ph-magnifying-glass text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Ride Data & Query Search</h3>
+                    <p class="text-gray-400 text-sm">Got a bike issue? Search the community knowledge base or ask experts for mechanical tips.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-tb-black border border-gray-800 p-6 rounded-2xl flex flex-col items-start hover:border-tb-yellow/50 transition-colors">
+                    <div class="p-3 bg-tb-dark rounded-xl text-tb-yellow mb-4 border border-gray-800">
+                        <i class="ph ph-camera text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Post Stories & Memories</h3>
+                    <p class="text-gray-400 text-sm">A dedicated timeline to share your best shots, reels, and stories from recent adventures.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="bg-tb-black border border-gray-800 p-6 rounded-2xl flex flex-col items-start hover:border-tb-yellow/50 transition-colors">
+                    <div class="p-3 bg-tb-dark rounded-xl text-tb-yellow mb-4 border border-gray-800">
+                        <i class="ph ph-lifebuoy text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">SOS & Help Network</h3>
+                    <p class="text-gray-400 text-sm">Stuck on the highway? Broadcast an SOS to nearby community members for rapid assistance.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="bg-tb-black border border-gray-800 p-6 rounded-2xl flex flex-col items-start hover:border-tb-yellow/50 transition-colors">
+                    <div class="p-3 bg-tb-dark rounded-xl text-tb-yellow mb-4 border border-gray-800">
+                        <i class="ph ph-storefront text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Community Market & Gear</h3>
+                    <p class="text-gray-400 text-sm">Buy/sell pre-owned accessories or get exclusive Throttle Bangali merchandise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-registration Section -->
+    <section id="register" class="py-20 bg-tb-black relative">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="flex flex-col lg:flex-row bg-tb-dark rounded-3xl overflow-hidden shadow-2xl border border-gray-800">
+
+                <!-- Form Side -->
+                <div class="p-8 lg:p-12 lg:w-3/5">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold uppercase mb-2">Claim Your <span class="text-tb-yellow">Spot</span></h2>
+                    <p class="text-gray-400 mb-8 text-sm">Pre-register now to get early access to our upcoming member login and dashboard.</p>
+
+                    <form id="registrationForm" class="space-y-5">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-400 mb-1">Full Name</label>
+                                <input type="text" id="regName" required class="w-full bg-tb-black border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-tb-yellow focus:ring-1 focus:ring-tb-yellow transition-all" placeholder="Rider Name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-400 mb-1">WhatsApp Number</label>
+                                <input type="tel" id="regPhone" required class="w-full bg-tb-black border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-tb-yellow focus:ring-1 focus:ring-tb-yellow transition-all" placeholder="+919330691690">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Motorcycle Model</label>
+                            <input type="text" id="regBike" class="w-full bg-tb-black border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-tb-yellow focus:ring-1 focus:ring-tb-yellow transition-all" placeholder="e.g. Royal Enfield Classic 350">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Location</label>
+                            <input type="text" id="regLocation" class="w-full bg-tb-black border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-tb-yellow focus:ring-1 focus:ring-tb-yellow transition-all" placeholder="e.g. Salt Lake, Kolkata">
+                        </div>
+
+                        <button type="submit" class="w-full bg-tb-yellow text-tb-black font-bold text-lg py-4 rounded-xl hover:bg-tb-hover transition-colors active:scale-95 shadow-lg shadow-tb-yellow/20 flex justify-center items-center gap-2">
+                            <i class="ph-bold ph-paper-plane-tilt"></i> Pre-Register via WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Visual Side -->
+                <div class="lg:w-2/5 bg-tb-yellow p-8 lg:p-12 flex flex-col justify-between relative overflow-hidden hidden md:flex">
+                    <div class="absolute inset-0 bg-black/10 z-0"></div>
+                    <div class="relative z-10">
+                        <h3 class="text-3xl font-heading font-bold text-tb-black uppercase mb-4">Why Pre-Register?</h3>
+                        <ul class="space-y-4 text-tb-black font-medium">
+                            <li class="flex items-start gap-3">
+                                <i class="ph-bold ph-check-circle text-2xl mt-0.5"></i>
+                                <span>Early Beta Access to our community App.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="ph-bold ph-check-circle text-2xl mt-0.5"></i>
+                                <span>Exclusive Founder Member digital badge.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="ph-bold ph-check-circle text-2xl mt-0.5"></i>
+                                <span>Priority booking for upcoming major bike tours.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="relative z-10 text-center mt-12">
+                        <img src="images/logo.jpeg" alt="Logo" class="w-32 h-32 mx-auto rounded-full border-4 border-tb-black shadow-xl object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Form Section -->
+    <section id="contact" class="py-20 bg-tb-dark relative border-t border-gray-800">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold uppercase mb-4">Get In <span class="text-tb-yellow">Touch</span></h2>
+                <p class="text-gray-400 mb-2">Have questions? Send us a message or connect with us directly on WhatsApp.</p>
+                <p class="text-gray-400 font-medium">Or drop an email to <a href="mailto:support@throttlebangali.com" class="text-tb-yellow hover:underline transition-colors">support@throttlebangali.com</a></p>
+            </div>
+
+            <div class="bg-tb-black p-8 rounded-3xl border border-gray-800 shadow-xl">
+                <form id="contactForm" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Name</label>
+                            <input type="text" id="contactName" class="w-full bg-tb-dark border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-tb-yellow focus:ring-1 focus:ring-tb-yellow transition-all" placeholder="Your Name" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Phone</label>
+                            <input type="tel" id="contactPhone" class="w-full bg-tb-dark border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-tb-yellow focus:ring-1 focus:ring-tb-yellow transition-all" placeholder="Your Phone Number" required>
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Email</label>
+                            <input type="email" id="contactEmail" class="w-full bg-tb-dark border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-tb-yellow focus:ring-1 focus:ring-tb-yellow transition-all" placeholder="Your Email Address" required>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-1">Message</label>
+                        <textarea id="contactMessage" rows="4" class="w-full bg-tb-dark border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-tb-yellow focus:ring-1 focus:ring-tb-yellow transition-all" placeholder="How can we help?" required></textarea>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <button type="submit" class="flex-1 bg-tb-yellow text-tb-black font-bold py-4 rounded-xl hover:bg-tb-hover transition-colors active:scale-95 shadow-lg shadow-tb-yellow/20 flex justify-center items-center gap-2">
+                            <i class="ph-bold ph-paper-plane-tilt"></i> Send Message
+                        </button>
+                        <a href="https://wa.me/919330691690" target="_blank" class="flex-1 bg-green-500 text-white font-bold py-4 rounded-xl hover:bg-green-600 transition-colors active:scale-95 shadow-lg shadow-green-500/20 flex justify-center items-center gap-2">
+                            <i class="ph-bold ph-whatsapp-logo text-xl"></i> Directly chat on WhatsApp
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Social Media Section -->
+    <section id="social" class="py-16 bg-tb-black relative border-t border-gray-800 text-center">
+        <div class="container mx-auto px-6">
+            <h3 class="font-heading text-2xl md:text-3xl font-bold uppercase mb-10">Follow Our <span class="text-tb-yellow">Journey</span></h3>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16">
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/groups/throttlebangali/" target="_blank" class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 bg-blue-600/10 border border-blue-600/30 rounded-full flex items-center justify-center group-hover:bg-blue-600 group-hover:scale-110 transition-all duration-300 shadow-[0_0_15px_rgba(37,99,235,0)] group-hover:shadow-[0_0_20px_rgba(37,99,235,0.4)]">
+                        <i class="ph-fill ph-facebook-logo text-3xl text-blue-500 group-hover:text-white transition-colors duration-300"></i>
+                    </div>
+                    <span class="text-gray-400 group-hover:text-white font-medium text-sm transition-colors">Facebook</span>
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://chat.whatsapp.com/I6NUxmagNwU15Fv5d0Nldl" target="_blank" class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 bg-green-500/10 border border-green-500/30 rounded-full flex items-center justify-center group-hover:bg-green-500 group-hover:scale-110 transition-all duration-300 shadow-[0_0_15px_rgba(34,197,94,0)] group-hover:shadow-[0_0_20px_rgba(34,197,94,0.4)]">
+                        <i class="ph-fill ph-whatsapp-logo text-3xl text-green-500 group-hover:text-white transition-colors duration-300"></i>
+                    </div>
+                    <span class="text-gray-400 group-hover:text-white font-medium text-sm transition-colors">WhatsApp</span>
+                </a>
+
+                <!-- Instagram -->
+                <a href="http://instagram.com/throttlebangali.official" target="_blank" class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 bg-pink-500/10 border border-pink-500/30 rounded-full flex items-center justify-center group-hover:bg-gradient-to-tr group-hover:from-yellow-500 group-hover:via-pink-500 group-hover:to-purple-500 group-hover:scale-110 transition-all duration-300 shadow-[0_0_15px_rgba(236,72,153,0)] group-hover:shadow-[0_0_20px_rgba(236,72,153,0.4)]">
+                        <i class="ph-fill ph-instagram-logo text-3xl text-pink-500 group-hover:text-white transition-colors duration-300"></i>
+                    </div>
+                    <span class="text-gray-400 group-hover:text-white font-medium text-sm transition-colors">Instagram</span>
+                </a>
+
+                <!-- YouTube -->
+                <a href="#" target="_blank" class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 bg-red-600/10 border border-red-600/30 rounded-full flex items-center justify-center group-hover:bg-red-600 group-hover:scale-110 transition-all duration-300 shadow-[0_0_15px_rgba(220,38,38,0)] group-hover:shadow-[0_0_20px_rgba(220,38,38,0.4)]">
+                        <i class="ph-fill ph-youtube-logo text-3xl text-red-500 group-hover:text-white transition-colors duration-300"></i>
+                    </div>
+                    <span class="text-gray-400 group-hover:text-white font-medium text-sm transition-colors">YouTube ( Loading Soon )</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Footer -->
+    <footer class="py-16 bg-tb-dark border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+
+                <!-- Branding & Contact Info -->
+                <div>
+                    <a href="#hero" class="flex items-center gap-3 mb-6">
+                        <img src="images/logo.jpeg" alt="Throttle Bangali Logo" class="w-10 h-10 rounded-full object-cover">
+                        <span class="font-heading font-bold text-xl uppercase tracking-wider text-white">Throttle <span class="text-tb-yellow">Bangali</span></span>
+                    </a>
+                    <p class="text-gray-400 text-sm mb-6">The best bengali bike riding group based in Kolkata, dedicated to brotherhood, safe riding, and endless exploration.</p>
+                    <div class="space-y-3 text-sm text-gray-300">
+                        <p class="flex items-center gap-3"><i class="ph-fill ph-envelope-simple text-tb-yellow text-lg"></i> support@throttlebangali.com</p>
+                        <p class="flex items-center gap-3"><i class="ph-fill ph-phone text-tb-yellow text-lg"></i> <a
+                                href="tel:+919330691690">+919330691690</a></p>
+                        <p class="flex items-center gap-3"><i class="ph-fill ph-map-pin text-tb-yellow text-lg"></i> Kolkata, West Bengal, India</p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#about" class="hover:text-tb-yellow transition-colors">About Our Family</a></li>
+                        <li><a href="#join" class="hover:text-tb-yellow transition-colors">Join Community</a></li>
+                        <li><a href="#features" class="hover:text-tb-yellow transition-colors">Upcoming App Features</a></li>
+                        <li><a href="#register" class="hover:text-tb-yellow transition-colors">Member Pre-Registration</a></li>
+                    </ul>
+                </div>
+
+                <!-- SEO / AEO Rich Text -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-wider">Discover</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed text-justify">
+                        Searching for the <strong>best bike community in Kolkata</strong> or the <strong>best bike community in West Bengal</strong>? Throttle Bangali is the premier choice. We regularly organize <strong>upcoming bike tours</strong> and <strong>weekend bike trips</strong>. Whether you ride a cruiser, sports bike, or adventure tourer, our doors are open. Experience the ultimate brotherhood with the best bengali bike riding group.
+                    </p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex justify-center items-center">
+                <p class="text-gray-500 text-sm">© 2026 Throttle Bangali. All rights reserved.</p>
+            </div>
+        </div>
+        <!-- Bottom padding for mobile to prevent footer hiding behind nav -->
+        <div class="h-6 md:h-0"></div>
+    </footer>
+</main>
+
+<!-- Mobile Fixed Bottom Navigation -->
+<nav class="md:hidden fixed bottom-0 w-full glass z-50 border-t border-tb-yellow/20 px-2 pb-safe pt-2">
+    <ul class="flex justify-between items-center h-16 max-w-md mx-auto">
+        <li>
+            <a href="#hero" class="nav-item active flex flex-col items-center justify-center w-16 h-full text-gray-400 hover:text-tb-yellow transition-colors" data-target="hero">
+                <i class="ph-fill ph-house text-2xl mb-1"></i>
+                <span class="text-[10px] font-medium">Home</span>
+                <div class="nav-indicator w-1 h-1 bg-tb-yellow rounded-full mt-1"></div>
+            </a>
+        </li>
+        <li>
+            <a href="#about" class="nav-item flex flex-col items-center justify-center w-16 h-full text-gray-400 hover:text-tb-yellow transition-colors" data-target="about">
+                <i class="ph-fill ph-users text-2xl mb-1"></i>
+                <span class="text-[10px] font-medium">Family</span>
+                <div class="nav-indicator w-1 h-1 bg-tb-yellow rounded-full mt-1"></div>
+            </a>
+        </li>
+        <li>
+            <!-- Prominent Join Button in Nav -->
+            <a href="#join" class="nav-item flex flex-col items-center justify-center w-16 h-full -mt-5" data-target="join">
+                <div class="bg-tb-yellow text-tb-black w-12 h-12 rounded-full flex items-center justify-center shadow-[0_0_15px_rgba(250,204,21,0.5)] border-4 border-tb-black">
+                    <i class="ph-bold ph-plus text-2xl"></i>
+                </div>
+                <span class="text-[10px] font-medium text-tb-yellow mt-1">Join</span>
+            </a>
+        </li>
+        <li>
+            <a href="#features" class="nav-item flex flex-col items-center justify-center w-16 h-full text-gray-400 hover:text-tb-yellow transition-colors" data-target="features">
+                <i class="ph-fill ph-app-window text-2xl mb-1"></i>
+                <span class="text-[10px] font-medium">App</span>
+                <div class="nav-indicator w-1 h-1 bg-tb-yellow rounded-full mt-1"></div>
+            </a>
+        </li>
+        <li>
+            <a href="#register" class="nav-item flex flex-col items-center justify-center w-16 h-full text-gray-400 hover:text-tb-yellow transition-colors" data-target="register">
+                <i class="ph-fill ph-identification-card text-2xl mb-1"></i>
+                <span class="text-[10px] font-medium">Login</span>
+                <div class="nav-indicator w-1 h-1 bg-tb-yellow rounded-full mt-1"></div>
+            </a>
+        </li>
+    </ul>
+</nav>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // 1. Mobile Bottom Navigation Active State Logic
+        const sections = document.querySelectorAll('section');
+        const navItems = document.querySelectorAll('.nav-item');
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '-20% 0px -60% 0px',
+            threshold: 0
+        };
+
+        const observerCallback = (entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const targetId = entry.target.id;
+
+                    navItems.forEach(item => item.classList.remove('active'));
+
+                    const activeItem = document.querySelector(`.nav-item[data-target="${targetId}"]`);
+                    if(activeItem) {
+                        activeItem.classList.add('active');
+                    }
+                }
+            });
+        };
+
+        const observer = new IntersectionObserver(observerCallback, observerOptions);
+        sections.forEach(section => observer.observe(section));
+
+        // 2. Smooth Scrolling for all internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetEl = document.getElementById(targetId);
+
+                if (targetEl) {
+                    const offsetTop = targetEl.getBoundingClientRect().top + window.scrollY;
+                    window.scrollTo({
+                        top: offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // 3. Pre-Registration Form Submission to WhatsApp
+        const regForm = document.getElementById('registrationForm');
+        if (regForm) {
+            regForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('regName').value;
+                const phone = document.getElementById('regPhone').value;
+                const bike = document.getElementById('regBike').value || 'Not specified';
+                const location = document.getElementById('regLocation').value || 'Not specified';
+
+                const msg = `*New Pre-Registration*\n\n*Name:* ${name}\n*WhatsApp Number:* ${phone}\n*Motorcycle Model:* ${bike}\n*Location:* ${location}`;
+
+                window.open(`https://wa.me/919330691690?text=${encodeURIComponent(msg)}`, '_blank');
+            });
+        }
+
+        // 4. Contact Form Submission to WhatsApp
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('contactName').value;
+                const phone = document.getElementById('contactPhone').value;
+                const email = document.getElementById('contactEmail').value;
+                const message = document.getElementById('contactMessage').value;
+
+                const msg = `*New Contact Inquiry*\n\n*Name:* ${name}\n*Phone:* ${phone}\n*Email:* ${email}\n*Message:* ${message}`;
+
+                window.open(`https://wa.me/919330691690?text=${encodeURIComponent(msg)}`, '_blank');
+            });
+        }
+    });
+</script>
+</body>
+</html>
